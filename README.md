@@ -60,40 +60,6 @@ I believe becoming a better engineer means understanding the **fundamentals behi
 
 ---
 
-## 🐹 Go Developer Mode: ON
-
-Alongside my frontend work, I write **Go** to build backend services and explore systems programming:
-
-- HTTP services and API design
-- Concurrency with goroutines and channels
-- Database integration and transactional workflows
-- Reliable financial operations
-
-```go
-package main
-
-import "fmt"
-
-type Engineer struct {
-	Name   string
-	Skills []string
-}
-
-func (e Engineer) Introduce() {
-	fmt.Printf("Hi, I'm %s. I work with: %v\n", e.Name, e.Skills)
-}
-
-func main() {
-	hesam := Engineer{
-		Name:   "Hesam Mirzaee",
-		Skills: []string{"TypeScript", "React", "Go", "PostgreSQL"},
-	}
-	hesam.Introduce()
-}
-```
-
----
-
 ## 🧠 Engineering Interests
 
 | Area | Focus |
