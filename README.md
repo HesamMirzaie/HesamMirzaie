@@ -82,27 +82,6 @@ I believe becoming a better engineer means understanding the **fundamentals behi
 - 🧩 Distributed systems and scalable architectures
 - 📐 System design and engineering fundamentals
 
----
-
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| 💳 **Go Payment System** | Wallet operations and reliable financial transactions with PostgreSQL | `Go` `PostgreSQL` |
-| ⚛️ **Frontend Architecture** | Maintainable, scalable applications with React and TypeScript | `React` `TypeScript` `Turborepo` |
-| 🧪 **Backend Experiments** | HTTP services, concurrency, database integration, software design | `Go` `Node.js` `Redis` |
-
-> 🔗 Add repository links to each project name for maximum impact.
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Hesam's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
 </div>
 
 ---
