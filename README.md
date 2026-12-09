@@ -7,7 +7,7 @@
 *Building reliable software by understanding the fundamentals beneath the tools.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-he3am.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://he3am.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hesam%20Mirzaee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hesammirzaie/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hesam%20Mirzaee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hesammirzaee/)
 
 </div>
 
